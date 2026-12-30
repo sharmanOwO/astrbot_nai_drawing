@@ -6,8 +6,6 @@
 
 ## 安装与鉴权
 
-此仓库同步自 2026-10-27 的运行服务器源码，插件版本保持 `1.0.0`。AstrBot 版本要求见 `metadata.yaml`（`>=4.11,<5`），声明支持 `aiocqhttp` 平台。
-
 在 AstrBot 插件管理中使用仓库地址 `https://github.com/sharmanOwO/astrbot_nai_drawing` 安装；手动安装时，将完整源码放入 `data/plugins/astrbot_nai_drawing/`。它与 `astrbot_plugin_ppnai`（泡泡画图）是不同的插件。
 
 仓库只包含代码和空凭据配置模板，不包含运行服务器上的 `prompt.json`、`presets.json`、用户目录、Token、个人预设和历史图片。历史文件缺失时由插件在使用过程中创建。
